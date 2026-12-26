@@ -75,9 +75,13 @@ final class BattlePassRewardRenderer {
         String rewardType = plugin.getMessageManager().getMessage(isPremium ? "reward-types.premium" : "reward-types.free");
 
         if (data.level >= level && hasAccess) {
-            ItemStack item = createIcon(plugin.getConfigManager().getGuiRewardAvailableMaterial(), Material.CHEST, "gui.reward-available");
+            Material fallback = isPremium ? Material.FURNACE_MINECART : Material.CHEST_MINECART;
+            Material configured = isPremium ? plugin.getConfigManager().getGuiPremiumAvailableMaterial() :
+                    plugin.getConfigManager().getGuiRewardAvailableMaterial();
+            String iconPath = isPremium ? "gui.reward-available-premium" : "gui.reward-available";
+            ItemStack item = createIcon(configured, fallback, iconPath);
             ItemMeta meta = item.getItemMeta();
-            applyGuiCustomModelData(meta, "gui.reward-available");
+            applyGuiCustomModelData(meta, iconPath);
             meta.setDisplayName(plugin.getMessageManager().getMessage("items.reward-available.name",
                     "%level%", String.valueOf(level),
                     "%type%", rewardType));
@@ -104,7 +108,7 @@ final class BattlePassRewardRenderer {
                     plugin.getConfigManager().getGuiPremiumLockedMaterial() :
                     plugin.getConfigManager().getGuiFreeLockedMaterial();
 
-            ItemStack item = createIcon(lockedMaterial, Material.GRAY_STAINED_GLASS,
+            ItemStack item = createIcon(lockedMaterial, Material.HOPPER_MINECART,
                     isPremium ? "gui.reward-locked.premium" : "gui.reward-locked.free");
             ItemMeta meta = item.getItemMeta();
             applyGuiCustomModelData(meta, isPremium ? "gui.reward-locked.premium" : "gui.reward-locked.free");

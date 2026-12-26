@@ -183,6 +183,10 @@ public class ConfigManager {
         return gui.getGuiRewardAvailableMaterial();
     }
 
+    public Material getGuiPremiumAvailableMaterial() {
+        return gui.getGuiPremiumAvailableMaterial();
+    }
+
     public Material getGuiSeparatorMaterial() {
         return gui.getGuiSeparatorMaterial();
     }

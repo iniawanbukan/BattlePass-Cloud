@@ -17,7 +17,8 @@ final class GuiConfiguration {
     private Material guiFreeLockedMaterial = Material.GRAY_STAINED_GLASS;
     private Material guiPremiumLockedMaterial = Material.GRAY_STAINED_GLASS;
     private Material guiPremiumNoPassMaterial = Material.IRON_BARS;
-    private Material guiRewardAvailableMaterial = Material.CHEST;
+    private Material guiRewardAvailableMaterial = Material.CHEST_MINECART;
+    private Material guiPremiumAvailableMaterial = Material.FURNACE_MINECART;
     private Material guiSeparatorMaterial = Material.GRAY_STAINED_GLASS_PANE;
     private Material guiFreeClaimedMaterial = Material.GREEN_STAINED_GLASS;
     private Material guiPremiumClaimedMaterial = Material.LIME_STAINED_GLASS;
@@ -37,7 +38,8 @@ final class GuiConfiguration {
         guiFreeLockedMaterial = parseGuiMaterial("gui.reward-locked.free", Material.GRAY_STAINED_GLASS);
         guiPremiumLockedMaterial = parseGuiMaterial("gui.reward-locked.premium", Material.GRAY_STAINED_GLASS);
         guiPremiumNoPassMaterial = parseGuiMaterial("gui.premium-no-pass", Material.IRON_BARS);
-        guiRewardAvailableMaterial = parseGuiMaterial("gui.reward-available", Material.CHEST);
+        guiRewardAvailableMaterial = parseGuiMaterial("gui.reward-available", Material.CHEST_MINECART);
+        guiPremiumAvailableMaterial = parseGuiMaterial("gui.reward-available-premium", Material.FURNACE_MINECART);
         guiSeparatorMaterial = parseGuiMaterial("gui.separator", Material.GRAY_STAINED_GLASS_PANE);
 
         if (isGuiEntryNone("gui.reward-claimed.free")) {
@@ -126,6 +128,10 @@ final class GuiConfiguration {
 
     Material getGuiRewardAvailableMaterial() {
         return guiRewardAvailableMaterial;
+    }
+
+    Material getGuiPremiumAvailableMaterial() {
+        return guiPremiumAvailableMaterial;
     }
 
     Material getGuiSeparatorMaterial() {

@@ -108,7 +108,7 @@ public class GuiClickListener implements Listener {
 
         // Reward materials are configurable and may also be used by action buttons.
         if ((slot >= 9 && slot <= 17) || (slot >= 27 && slot <= 35)) {
-            if (clicked.getType() == plugin.getConfigManager().getGuiRewardAvailableMaterial()) {
+            if (isClaimableRewardMaterial(clicked.getType())) {
                 handleRewardClaim(player, slot, currentPage);
             }
             return;
@@ -154,6 +154,13 @@ public class GuiClickListener implements Listener {
             default:
                 break;
         }
+    }
+
+    private boolean isClaimableRewardMaterial(Material material) {
+        Material configured = plugin.getConfigManager().getGuiRewardAvailableMaterial();
+        Material premiumConfigured = plugin.getConfigManager().getGuiPremiumAvailableMaterial();
+        return material == configured || material == premiumConfigured || material == Material.CHEST_MINECART ||
+                material == Material.FURNACE_MINECART;
     }
 
     private void handleRewardClaim(Player player, int slot, int currentPage) {

@@ -1,4 +1,4 @@
-prefix: "<gradient:#FF6B6B:#4ECDC4>BATTLE PASS</gradient> &8» "
+prefix: "&bBATTLE PASS &8» "
 
 messages:
   plugin-enabled: "<gradient:#00FF88:#00D4FF>✓ Battle Pass enabled successfully!</gradient>"
@@ -151,7 +151,7 @@ messages:
     xp-event-already-active: "<gradient:#FF6B6B:#FF0000>An XP event is already active!</gradient>"
 
 gui:
-  battlepass: "<gradient:#FF6B6B:#4ECDC4>⚡ BATTLE PASS</gradient> &8- &7Page %page%"
+  battlepass: "&b⚡ BATTLE PASS &8- &7Page %page%"
   missions: "<gradient:#4ECDC4:#45B7D1>Daily Missions</gradient>"
   leaderboard: "<gradient:#FFD93D:#FF6B6B>Battle Pass Leaderboard</gradient>"
 
@@ -228,15 +228,15 @@ items:
       - "<gradient:#FF6B6B:#FF0000>⏰ ON COOLDOWN</gradient>"
 
   reward-available:
-    name: "<gradient:#00FF88:#45B7D1>✓ Level %level% Reward</gradient>"
+    name: "&a✓ Level %level% Reward"
     lore-header:
       - "&7"
-      - "<gradient:#4ECDC4:#45B7D1>▼ Rewards ▼</gradient>"
+      - "&b▼ Rewards ▼"
     lore-footer:
       - "&7"
-      - "&8▸ &7Required Level: <gradient:#FFD93D:#FF6B6B>%level%</gradient>"
+      - "&8▸ &7Required Level: &e%level%"
       - "&7"
-      - "<gradient:#00FF88:#45B7D1>▶ CLICK TO CLAIM!</gradient>"
+      - "&a▶ CLICK TO CLAIM!"
 
   reward-claimed:
     name: "&8Level %level% %type% Reward - Claimed"
@@ -250,26 +250,26 @@ items:
       - "&8Minecart marker: already claimed"
 
   reward-premium-locked:
-    name: "<gradient:#FFD93D:#FF6B6B>Level %level% Premium Reward</gradient>"
+    name: "&6Level %level% Premium Reward"
     lore-header:
       - "&7"
-      - "<gradient:#FFD93D:#FF6B6B>▼ Rewards ▼</gradient>"
+      - "&6▼ Rewards ▼"
     lore-footer:
       - "&7"
-      - "&8▸ &7Required Level: <gradient:#FFD93D:#FF6B6B>%level%</gradient>"
+      - "&8▸ &7Required Level: &e%level%"
       - "&7"
-      - "<gradient:#FFD93D:#FF6B6B>⭐ PREMIUM ONLY</gradient>"
+      - "&6⭐ PREMIUM ONLY"
 
   reward-level-locked:
-    name: "<gradient:#FF6B6B:#FF0000>Level %level% Reward</gradient>"
+    name: "&cLevel %level% Reward"
     lore-header:
       - "&7"
       - "&8▼ Rewards ▼"
     lore-footer:
       - "&7"
-      - "&8▸ &7Required Level: <gradient:#FF6B6B:#FF0000>%level%</gradient>"
+      - "&8▸ &7Required Level: &c%level%"
       - "&7"
-      - "<gradient:#FF6B6B:#FF0000>LOCKED</gradient>"
+      - "&cLOCKED"
 
   mission-timer:
     name: "<gradient:#4ECDC4:#45B7D1>⏰ Time Until Reset</gradient>"

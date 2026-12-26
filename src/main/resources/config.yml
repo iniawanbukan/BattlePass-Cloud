@@ -66,11 +66,16 @@ gui:
     free: GRAY_STAINED_GLASS
     premium: GRAY_STAINED_GLASS
   premium-no-pass: IRON_BARS
-  reward-available: CHEST
+  reward-available: CHEST_MINECART
+  reward-available-premium: FURNACE_MINECART
   reward-claimed:
     # A minecart clearly marks rewards that have already been taken.
     free: MINECART
     premium: MINECART
+  # Used for rewards that are not unlocked by the player's current level.
+  reward-locked:
+    free: HOPPER_MINECART
+    premium: HOPPER_MINECART
   separator: GRAY_STAINED_GLASS_PANE
   # Optional custom model data for the page navigation arrows
   navigation:
