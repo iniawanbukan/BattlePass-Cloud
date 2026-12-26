@@ -1,74 +1,74 @@
 prefix: "&bBATTLE PASS &8» "
 
 messages:
-  plugin-enabled: "<gradient:#00FF88:#00D4FF>✓ Battle Pass enabled successfully!</gradient>"
-  config-reloaded: "<gradient:#00FF88:#00D4FF>✓ Configuration reloaded!</gradient>"
+  plugin-enabled: "&b✓ Battle Pass enabled successfully!"
+  config-reloaded: "&b✓ Configuration reloaded!"
   reload-failed: "&cConfiguration reload failed. Check the server log."
   reset-busy: "&cA reset is already in progress. Please wait."
   reset-cooldown: "&cPlease wait a few seconds before resetting the season again."
   reset-failed: "&cThe reset could not be completed. Check the server log."
 
-  player-only: "<gradient:#FF0000:#FF6B6B>✗ Only players can use this command!</gradient>"
-  no-permission: "<gradient:#FF0000:#FF6B6B>✗ You don't have permission to use this command!</gradient>"
-  player-not-found: "<gradient:#FF0000:#FF6B6B>✗ Player not found!</gradient>"
-  data-loading: "<gradient:#FFD93D:#FF6B6B>⏳ Your Battle Pass data is still loading, please try again in a moment!</gradient>"
+  player-only: "&b✗ Only players can use this command!"
+  no-permission: "&b✗ You don't have permission to use this command!"
+  player-not-found: "&b✗ Player not found!"
+  data-loading: "&b⏳ Your Battle Pass data is still loading, please try again in a moment!"
   leaderboard-unavailable: "&cThe leaderboard is temporarily unavailable. Please try again."
-  invalid-amount: "<gradient:#FF0000:#FF6B6B>✗ Invalid amount! Please enter a number.</gradient>"
-  amount-must-be-positive: "<gradient:#FF0000:#FF6B6B>✗ Amount must be positive!</gradient>"
-  invalid-item-type: "<gradient:#FF0000:#FF6B6B>✗ Invalid item type! Use 'premium', 'levelboost' or 'xpevent'.</gradient>"
+  invalid-amount: "&b✗ Invalid amount! Please enter a number."
+  amount-must-be-positive: "&b✗ Amount must be positive!"
+  invalid-item-type: "&b✗ Invalid item type! Use 'premium', 'levelboost' or 'xpevent'."
 
   usage:
-    battlepass: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass"
-    add-premium: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass addpremium <player>"
-    remove-premium: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass removepremium <player>"
-    add-xp: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass addxp <player> <amount>"
-    remove-xp: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass removexp <player> <amount>"
+    battlepass: "&bUsage: &f/battlepass"
+    add-premium: "&bUsage: &f/battlepass addpremium <player>"
+    remove-premium: "&bUsage: &f/battlepass removepremium <player>"
+    add-xp: "&bUsage: &f/battlepass addxp <player> <amount>"
+    remove-xp: "&bUsage: &f/battlepass removexp <player> <amount>"
     add-level: "&eUsage: /battlepass addlevel <player> <amount>"
     remove-level: "&eUsage: /battlepass removelevel <player> <amount>"
-    giveitem: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass giveitem <type> <player> <amount>"
-    reset-player: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass resetplayer <player>"
-    edit-rewards-season: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass edit rewards season <number>"
-    event: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/bp event <multiplier> <duration> &7(e.g. /bp event 2x 1h)"
-    exclude-top: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass excludefromtop <player>"
-    include-top: "<gradient:#FFE66D:#FF6B6B>Usage:</gradient> &f/battlepass includetop <player>"
+    giveitem: "&bUsage: &f/battlepass giveitem <type> <player> <amount>"
+    reset-player: "&bUsage: &f/battlepass resetplayer <player>"
+    edit-rewards-season: "&bUsage: &f/battlepass edit rewards season <number>"
+    event: "&bUsage: &f/bp event <multiplier> <duration> &7(e.g. /bp event 2x 1h)"
+    exclude-top: "&bUsage: &f/battlepass excludefromtop <player>"
+    include-top: "&bUsage: &f/battlepass includetop <player>"
 
   reset-player:
-    sender: "<gradient:#00FF88:#00D4FF>✓</gradient> Successfully reset battle pass progress for <gradient:#FFD93D:#FF6B6B>%player%</gradient>"
-    target: "<gradient:#FF6B6B:#FF0000>⚠</gradient> Your Battle Pass progress has been reset by an admin!"
+    sender: "&b✓ Successfully reset battle pass progress for &b%player%"
+    target: "&b⚠ Your Battle Pass progress has been reset by an admin!"
 
   help:
-    header: "<gradient:#FFD93D:#FF6B6B>⚡ BATTLE PASS COMMANDS ⚡</gradient>"
-    battlepass: "<gradient:#4ECDC4:#45B7D1>/battlepass</gradient> &7- Open the Battle Pass GUI"
-    help: "<gradient:#4ECDC4:#45B7D1>/bp help</gradient> &7- Show this help menu"
-    reload: "<gradient:#4ECDC4:#45B7D1>/bp reload</gradient> &7- Reload the configuration"
-    reset-season: "<gradient:#4ECDC4:#45B7D1>/bp reset season</gradient> &7- Force reset the season"
-    reset-missions: "<gradient:#4ECDC4:#45B7D1>/bp reset missions</gradient> &7- Force reset daily missions"
-    reset-player: "<gradient:#4ECDC4:#45B7D1>/bp resetplayer <player></gradient> &7- Reset battle pass progress for a player"
-    add-premium: "<gradient:#4ECDC4:#45B7D1>/bp addpremium <player></gradient> &7- Give premium pass"
-    remove-premium: "<gradient:#4ECDC4:#45B7D1>/bp removepremium <player></gradient> &7- Remove premium pass"
-    add-xp: "<gradient:#4ECDC4:#45B7D1>/bp addxp <player> <amount></gradient> &7- Add XP to a player"
-    add-level: "<gradient:#4ECDC4:#45B7D1>/bp addlevel <player> <amount></gradient> &7- Add levels to a player"
-    remove-level: "<gradient:#4ECDC4:#45B7D1>/bp removelevel <player> <amount></gradient> &7- Remove levels from a player"
-    remove-xp: "<gradient:#4ECDC4:#45B7D1>/bp removexp <player> <amount></gradient> &7- Remove XP from a player"
-    giveitem: "<gradient:#4ECDC4:#45B7D1>/bp giveitem <type> <player> <amount></gradient> &7- Give custom items"
-    exclude-top: "<gradient:#4ECDC4:#45B7D1>/bp excludefromtop <player></gradient> &7- Hide player from leaderboard"
-    include-top: "<gradient:#4ECDC4:#45B7D1>/bp includetop <player></gradient> &7- Show player in leaderboard"
-    edit-rewards-season: "<gradient:#4ECDC4:#45B7D1>/bp edit rewards season <number></gradient> &7- Edit rewards for a specific season"
-    event: "<gradient:#4ECDC4:#45B7D1>/bp event <multiplier> <duration></gradient> &7- Start an XP multiplier event"
-    stopevent: "<gradient:#4ECDC4:#45B7D1>/bp stopevent</gradient> &7- Stop the current XP event"
+    header: "&b⚡ BATTLE PASS COMMANDS ⚡"
+    battlepass: "&b/battlepass &7- Open the Battle Pass GUI"
+    help: "&b/bp help &7- Show this help menu"
+    reload: "&b/bp reload &7- Reload the configuration"
+    reset-season: "&b/bp reset season &7- Force reset the season"
+    reset-missions: "&b/bp reset missions &7- Force reset daily missions"
+    reset-player: "&b/bp resetplayer <player> &7- Reset battle pass progress for a player"
+    add-premium: "&b/bp addpremium <player> &7- Give premium pass"
+    remove-premium: "&b/bp removepremium <player> &7- Remove premium pass"
+    add-xp: "&b/bp addxp <player> <amount> &7- Add XP to a player"
+    add-level: "&b/bp addlevel <player> <amount> &7- Add levels to a player"
+    remove-level: "&b/bp removelevel <player> <amount> &7- Remove levels from a player"
+    remove-xp: "&b/bp removexp <player> <amount> &7- Remove XP from a player"
+    giveitem: "&b/bp giveitem <type> <player> <amount> &7- Give custom items"
+    exclude-top: "&b/bp excludefromtop <player> &7- Hide player from leaderboard"
+    include-top: "&b/bp includetop <player> &7- Show player in leaderboard"
+    edit-rewards-season: "&b/bp edit rewards season <number> &7- Edit rewards for a specific season"
+    event: "&b/bp event <multiplier> <duration> &7- Start an XP multiplier event"
+    stopevent: "&b/bp stopevent &7- Stop the current XP event"
 
   premium:
-    given-sender: "<gradient:#00FF88:#00D4FF>✓</gradient> Premium pass given to <gradient:#FFD93D:#FF6B6B>%target%</gradient>"
-    given-target: "<gradient:#FFD93D:#FF6B6B>★ CONGRATULATIONS ★</gradient>\n<gradient:#F7B731:#FC4A1A>You now have the Premium Battle Pass!</gradient>"
-    removed-sender: "<gradient:#FF6B6B:#FF0000>✗</gradient> Premium pass removed from %target%"
-    removed-target: "<gradient:#FF6B6B:#FF0000>Your Premium Battle Pass has been removed!</gradient>"
-    required: "<gradient:#FF0000:#FF6B6B>⚠ You need the Premium Pass to claim this reward!</gradient>"
+    given-sender: "&b✓ Premium pass given to &b%target%"
+    given-target: "&b★ CONGRATULATIONS ★\n&bYou now have the Premium Battle Pass!"
+    removed-sender: "&b✗ Premium pass removed from %target%"
+    removed-target: "&bYour Premium Battle Pass has been removed!"
+    required: "&b⚠ You need the Premium Pass to claim this reward!"
 
   xp:
-    added-sender: "<gradient:#00FF88:#00D4FF>✓</gradient> Added <gradient:#FFD93D:#FF6B6B>%amount% XP</gradient> to %target%"
-    added-target: "<gradient:#00FF88:#45B7D1>+ %amount% XP</gradient>"
-    removed-sender: "<gradient:#FF6B6B:#FF0000>✗</gradient> Removed %amount% XP from %target%"
-    removed-target: "<gradient:#FF6B6B:#FF0000>- %amount% XP</gradient>"
+    added-sender: "&b✓ Added &b%amount% XP to %target%"
+    added-target: "&b+ %amount% XP"
+    removed-sender: "&b✗ Removed %amount% XP from %target%"
+    removed-target: "&b- %amount% XP"
 
   level:
     added-sender: "&aAdded &e%amount% &alevel(s) to &e%target% &a(now level &e%level%&a)."
@@ -78,154 +78,154 @@ messages:
     max-reached: "&e%target% &cis already at max level &e(%level%)&c."
     min-reached: "&e%target% &cis already at minimum level &e(%level%)&c."
 
-  level-up: "<gradient:#FFD93D:#FF6B6B>⬆ LEVEL UP!</gradient> <gradient:#4ECDC4:#45B7D1>You are now level %level%</gradient>"
-  new-rewards: "<gradient:#00FF88:#45B7D1>NEW REWARDS!</gradient> &fYou have new rewards available to claim!"
+  level-up: "&b⬆ LEVEL UP! &bYou are now level %level%"
+  new-rewards: "&bNEW REWARDS! &fYou have new rewards available to claim!"
 
-  rewards-available: "<gradient:#4ECDC4:#45B7D1>Welcome back!</gradient> &fYou have <gradient:#FFD93D:#FF6B6B>%amount% rewards</gradient> available!"
-  rewards-notification: "You have <gradient:#FFD93D:#FF6B6B>%amount% new rewards</gradient> to claim!"
+  rewards-available: "&bWelcome back! &fYou have &b%amount% rewards available!"
+  rewards-notification: "You have &b%amount% new rewards to claim!"
 
   mission:
-    completed: "<gradient:#00FF88:#45B7D1>✓ MISSION COMPLETED:</gradient> &a%mission% <gradient:#FFD93D:#FF6B6B>(+%reward_xp% XP)</gradient>"
-    reset: "<gradient:#FF6B6B:#4ECDC4>⟳ Daily missions have been reset!</gradient>"
-    forced-reset: "<gradient:#FF6B6B:#4ECDC4>⟳ An administrator has reset the daily missions!</gradient>"
-    admin-reset: "<gradient:#FF6B6B:#4ECDC4>⟳ An administrator has reset the daily missions!</gradient>"
-    reset-complete: "<gradient:#00FF88:#00D4FF>✓ Missions have been successfully reset!</gradient>"
-    reset-admin: "<gradient:#FF6B6B:#4ECDC4>⟳ %admin% has forcefully reset the daily missions!</gradient>"
+    completed: "&b✓ MISSION COMPLETED: &a%mission% &b(+%reward_xp% XP)"
+    reset: "&b⟳ Daily missions have been reset!"
+    forced-reset: "&b⟳ An administrator has reset the daily missions!"
+    admin-reset: "&b⟳ An administrator has reset the daily missions!"
+    reset-complete: "&b✓ Missions have been successfully reset!"
+    reset-admin: "&b⟳ %admin% has forcefully reset the daily missions!"
     actionbar-progress: "&c%mission%: &7%current%&f/&8%required%"
-    actionbar-completed: "<gradient:#00FF88:#45B7D1>✓ COMPLETED:</gradient> &a&l%mission%"
+    actionbar-completed: "&b✓ COMPLETED: &a&l%mission%"
     actionbar-prefix: "&7[&6Progress&7]"
-    not-found: "<gradient:#FF6B6B:#FF0000>✗ Mission not found!</gradient>"
+    not-found: "&b✗ Mission not found!"
 
   season:
     archive-unavailable: "&cCould not load this season's rewards. Check the server log."
-    reset: "<gradient:#FF0000:#FFD93D>SEASON RESET</gradient>\n<gradient:#4ECDC4:#45B7D1>The Battle Pass season has ended! A new season begins now!</gradient>"
-    forced-reset: "<gradient:#FF0000:#FFD93D>FORCED SEASON RESET</gradient>\n<gradient:#4ECDC4:#45B7D1>An administrator has reset the Battle Pass season!</gradient>"
-    reset-warning: "<gradient:#FFD93D:#FF6B6B>⚠ WARNING:</gradient> &fThe season will be reset in 2 seconds. All player progress will be lost!"
-    reset-complete: "<gradient:#00FF88:#00D4FF>✓ Season has been successfully reset!</gradient>"
-    reset-admin: "<gradient:#FF0000:#FFD93D>SEASON RESET</gradient>\n<gradient:#4ECDC4:#45B7D1>%admin% has forcefully reset the Battle Pass season!</gradient>"
-    ends-in: "&7Season ends in: <gradient:#FFD93D:#FF6B6B>%season_time%</gradient>"
-    achievement: "<gradient:#FFD93D:#FF6B6B>%player%</gradient> has completed the entire Battle Pass!"
-    premium-achievement: "<gradient:#FFD93D:#FF6B6B>%player%</gradient> has become a <gradient:#FF00FF:#00FFFF>LEGEND</gradient> by completing the Premium Battle Pass!"
-    new-season: "<gradient:#FFD93D:#FF6B6B>Season %season% has begun!</gradient>"
-    rotation-disabled: "<gradient:#FF6B6B:#FF0000>✗ Season rotation is not enabled in config!</gradient>"
-    invalid-season: "<gradient:#FF6B6B:#FF0000>✗ Invalid season number! Must be between 1 and %max%.</gradient>"
-    editing-season: "<gradient:#00FF88:#00D4FF>✓</gradient> Editing rewards for <gradient:#FFD93D:#FF6B6B>Season %season%</gradient>. Changes save directly to the season folder."
+    reset: "&bSEASON RESET\n&bThe Battle Pass season has ended! A new season begins now!"
+    forced-reset: "&bFORCED SEASON RESET\n&bAn administrator has reset the Battle Pass season!"
+    reset-warning: "&b⚠ WARNING: &fThe season will be reset in 2 seconds. All player progress will be lost!"
+    reset-complete: "&b✓ Season has been successfully reset!"
+    reset-admin: "&bSEASON RESET\n&b%admin% has forcefully reset the Battle Pass season!"
+    ends-in: "&7Season ends in: &b%season_time%"
+    achievement: "&b%player% has completed the entire Battle Pass!"
+    premium-achievement: "&b%player% has become a &bLEGEND by completing the Premium Battle Pass!"
+    new-season: "&bSeason %season% has begun!"
+    rotation-disabled: "&b✗ Season rotation is not enabled in config!"
+    invalid-season: "&b✗ Invalid season number! Must be between 1 and %max%."
+    editing-season: "&b✓ Editing rewards for &bSeason %season%. Changes save directly to the season folder."
 
   rewards:
-    free-claimed: "<gradient:#00FF88:#45B7D1>✓ Free Rewards Claimed!</gradient>"
-    premium-claimed: "<gradient:#FFD93D:#FF6B6B>★ Premium Rewards Claimed!</gradient>"
-    already-claimed: "<gradient:#FF6B6B:#FF0000>✗ You have already claimed this reward!</gradient>"
-    cannot-claim: "<gradient:#FF6B6B:#FF0000>✗ You cannot claim this reward!</gradient>"
-    locked: "<gradient:#FF0000:#FF6B6B>LOCKED</gradient> &7(Level %level% Required)"
-    item-reward: "&7• &f%amount%x <gradient:#4ECDC4:#45B7D1>%item%</gradient>"
-    item-reward-dropped: "&7• &f%amount%x <gradient:#4ECDC4:#45B7D1>%item%</gradient> <gradient:#FFD93D:#FF6B6B>(Dropped on ground)</gradient>"
-    command-reward: "&7• <gradient:#FFD93D:#FF6B6B>%reward%</gradient>"
-    already-claimed-error: "<gradient:#FF6B6B:#FF0000>✗ This reward has already been redeemed! If you believe this is an error, please contact our staff.</gradient>"
+    free-claimed: "&b✓ Free Rewards Claimed!"
+    premium-claimed: "&b★ Premium Rewards Claimed!"
+    already-claimed: "&b✗ You have already claimed this reward!"
+    cannot-claim: "&b✗ You cannot claim this reward!"
+    locked: "&bLOCKED &7(Level %level% Required)"
+    item-reward: "&7• &f%amount%x &b%item%"
+    item-reward-dropped: "&7• &f%amount%x &b%item% &b(Dropped on ground)"
+    command-reward: "&7• &b%reward%"
+    already-claimed-error: "&b✗ This reward has already been redeemed! If you believe this is an error, please contact our staff."
 
   daily-reward:
-    claimed: "<gradient:#00FF88:#45B7D1>✓ Daily Reward Claimed!</gradient> &fYou received <gradient:#FFD93D:#FF6B6B>%amount% XP</gradient>"
-    already-claimed: "<gradient:#FF6B6B:#FF0000>✗ You have already claimed your daily reward!</gradient>"
+    claimed: "&b✓ Daily Reward Claimed! &fYou received &b%amount% XP"
+    already-claimed: "&b✗ You have already claimed your daily reward!"
 
   event:
     start-failed: "&cCould not start the XP event. Check the server log if the problem persists."
-    started: "<gradient:#FFD700:#FF6B6B>XP EVENT STARTED!</gradient> &fAll mission XP is now <gradient:#00FF88:#45B7D1>%multiplier%x</gradient> for <gradient:#4ECDC4:#45B7D1>%duration%</gradient>!"
-    ended: "<gradient:#FF6B6B:#FF0000>The XP event has ended.</gradient> &7Mission XP rewards are back to normal."
-    stopped: "<gradient:#FF6B6B:#FF0000>The XP event has been stopped by an admin.</gradient>"
-    not-active: "<gradient:#FF6B6B:#FF0000>There is no active XP event.</gradient>"
-    invalid-multiplier: "<gradient:#FF6B6B:#FF0000>Invalid multiplier! Use a number between 2 and 100 (e.g. 2x, 3x).</gradient>"
-    invalid-duration: "<gradient:#FF6B6B:#FF0000>Invalid duration! Use format like 30m, 1h, 2h30m.</gradient>"
+    started: "&bXP EVENT STARTED! &fAll mission XP is now &b%multiplier%x for &b%duration%!"
+    ended: "&bThe XP event has ended. &7Mission XP rewards are back to normal."
+    stopped: "&bThe XP event has been stopped by an admin."
+    not-active: "&bThere is no active XP event."
+    invalid-multiplier: "&bInvalid multiplier! Use a number between 2 and 100 (e.g. 2x, 3x)."
+    invalid-duration: "&bInvalid duration! Use format like 30m, 1h, 2h30m."
 
   exclude-top:
-    excluded: "<gradient:#00FF88:#45B7D1>✓</gradient> %player% is now excluded from the top leaderboard."
-    included: "<gradient:#00FF88:#45B7D1>✓</gradient> %player% is now included in the top leaderboard."
+    excluded: "&b✓ %player% is now excluded from the top leaderboard."
+    included: "&b✓ %player% is now included in the top leaderboard."
 
   items:
-    given: "<gradient:#00FF88:#45B7D1>✓</gradient> Given <gradient:#FFD93D:#FF6B6B>%amount%x %item%</gradient> to %target%"
-    given-dropped: "<gradient:#00FF88:#45B7D1>✓</gradient> Given <gradient:#FFD93D:#FF6B6B>%amount%x %item%</gradient> to %target% <gradient:#FFE66D:#FF6B6B>(Some items dropped)</gradient>"
-    received: "<gradient:#00FF88:#45B7D1>✓</gradient> You received <gradient:#FFD93D:#FF6B6B>%amount%x %item%</gradient>"
-    already-have-premium: "<gradient:#FF6B6B:#FF0000>✗ You already have the Premium Battle Pass!</gradient>"
-    premium-activated: "<gradient:#FFD93D:#FF6B6B>★ PREMIUM ACTIVATED ★</gradient>\n<gradient:#F7B731:#FC4A1A>You now have access to all premium rewards!</gradient>"
-    max-level-reached: "<gradient:#FF6B6B:#FF0000>✗ You have already reached the maximum level!</gradient>"
-    xp-boost-used: "<gradient:#00FF88:#45B7D1>★ XP BOOST!</gradient>\n<gradient:#4ECDC4:#45B7D1>Consumed %items% elixir(s) and gained %amount% XP!</gradient>"
-    xp-event-activated: "<gradient:#FFD700:#FF4500>XP EVENT!</gradient> <gradient:#4ECDC4:#45B7D1>%player%</gradient> &fhas activated a <gradient:#FFD93D:#FF6B6B>2x XP Event</gradient> for <gradient:#4ECDC4:#45B7D1>%duration%</gradient>!"
-    xp-event-already-active: "<gradient:#FF6B6B:#FF0000>An XP event is already active!</gradient>"
+    given: "&b✓ Given &b%amount%x %item% to %target%"
+    given-dropped: "&b✓ Given &b%amount%x %item% to %target% &b(Some items dropped)"
+    received: "&b✓ You received &b%amount%x %item%"
+    already-have-premium: "&b✗ You already have the Premium Battle Pass!"
+    premium-activated: "&b★ PREMIUM ACTIVATED ★\n&bYou now have access to all premium rewards!"
+    max-level-reached: "&b✗ You have already reached the maximum level!"
+    xp-boost-used: "&b★ XP BOOST!\n&bConsumed %items% elixir(s) and gained %amount% XP!"
+    xp-event-activated: "&bXP EVENT! &b%player% &fhas activated a &b2x XP Event for &b%duration%!"
+    xp-event-already-active: "&bAn XP event is already active!"
 
 gui:
-  battlepass: "&b⚡ BATTLE PASS &8- &7Page %page%"
-  missions: "<gradient:#4ECDC4:#45B7D1>Daily Missions</gradient>"
-  leaderboard: "<gradient:#FFD93D:#FF6B6B>Battle Pass Leaderboard</gradient>"
+  battlepass: "&b&lBattlepass &8- &7(%page%/%end_page%)"
+  missions: "&bDaily Missions"
+  leaderboard: "&bBattle Pass Leaderboard"
 
 items:
   progress:
-    name: "<gradient:#FFD93D:#FF6B6B>⭐ Your Progress</gradient>"
+    name: "&b⭐ Your Progress"
     # Translatable line shown below the season countdown. Use %current_season% as placeholder.
-    current-season: "&8▸ &7Current Season: <gradient:#FFD93D:#FF6B6B>%current_season%</gradient>"
+    current-season: "&8▸ &7Current Season: &b%current_season%"
     lore:
       - "&7"
-      - "&8▸ &7Level: <gradient:#4ECDC4:#45B7D1>%level%</gradient>&7/<gradient:#4ECDC4:#45B7D1>%max_level%</gradient>"
-      - "&8▸ &7XP: <gradient:#FFD93D:#FF6B6B>%xp%</gradient>&7/<gradient:#FFD93D:#FF6B6B>%xp_needed%</gradient>"
+      - "&8▸ &7Level: &b%level%&7/&b%max_level%"
+      - "&8▸ &7XP: &b%xp%&7/&b%xp_needed%"
       - "&7"
       - "&8▸ &7Premium Pass: %premium_status%"
-      - "&8▸ &7Season Ends: <gradient:#FF6B6B:#FFD93D>%season_time%</gradient>"
+      - "&8▸ &7Season Ends: &b%season_time%"
       - "&7"
       - "&7Complete missions to earn XP"
       - "&7and unlock amazing rewards!"
 
   premium-status:
-    active: "<gradient:#00FF88:#45B7D1>✓ ACTIVE</gradient>"
-    inactive: "<gradient:#FF6B6B:#FF0000>✗ INACTIVE</gradient>"
+    active: "&b✓ ACTIVE"
+    inactive: "&b✗ INACTIVE"
 
   separator:
     name: " "
 
   previous-page:
-    name: "<gradient:#4ECDC4:#45B7D1>← Previous Page</gradient>"
+    name: "&b← Previous Page"
     lore:
       - "&7Click to go to page %page%"
 
   next-page:
-    name: "<gradient:#4ECDC4:#45B7D1>Next Page →</gradient>"
+    name: "&bNext Page →"
     lore:
       - "&7Click to go to page %page%"
 
   missions-button:
-    name: "<gradient:#4ECDC4:#45B7D1>Daily Missions</gradient>"
+    name: "&bDaily Missions"
     lore:
       - "&7"
       - "&7Complete daily missions"
       - "&7to earn bonus XP!"
       - "&7"
-      - "&8▸ &7Resets in: <gradient:#FFD93D:#FF6B6B>%reset_time%</gradient>"
+      - "&8▸ &7Resets in: &b%reset_time%"
       - "&7"
-      - "<gradient:#4ECDC4:#45B7D1>▶ CLICK TO VIEW</gradient>"
+      - "&b▶ CLICK TO VIEW"
 
   leaderboard-button:
-    name: "<gradient:#FFD93D:#FF6B6B>Leaderboard</gradient>"
+    name: "&bLeaderboard"
     lore:
       - "&7"
       - "&7View the top 10 players"
       - "&7with highest battle pass levels!"
       - "&7"
-      - "<gradient:#FFD93D:#FF6B6B>▶ CLICK TO VIEW</gradient>"
+      - "&b▶ CLICK TO VIEW"
 
   daily-reward:
-    name: "<gradient:#FFD93D:#FF6B6B>☀ Daily Reward</gradient>"
+    name: "&b☀ Daily Reward"
     lore-available:
       - "&7"
       - "&7Claim your daily XP bonus!"
       - "&7"
-      - "&8▸ &7Reward: <gradient:#FFD93D:#FF6B6B>%xp% XP</gradient>"
+      - "&8▸ &7Reward: &b%xp% XP"
       - "&7"
-      - "<gradient:#00FF88:#45B7D1>▶ CLICK TO CLAIM!</gradient>"
+      - "&b▶ CLICK TO CLAIM!"
     lore-cooldown:
       - "&7"
       - "&7You have already claimed"
       - "&7your daily reward!"
       - "&7"
-      - "&8▸ &7Reward: <gradient:#FFD93D:#FF6B6B>%xp% XP</gradient>"
-      - "&8▸ &7Next claim: <gradient:#FF6B6B:#FF0000>%time%</gradient>"
+      - "&8▸ &7Reward: &b%xp% XP"
+      - "&8▸ &7Next claim: &b%time%"
       - "&7"
-      - "<gradient:#FF6B6B:#FF0000>⏰ ON COOLDOWN</gradient>"
+      - "&b⏰ ON COOLDOWN"
 
   reward-available:
     name: "&a✓ Level %level% Reward"
@@ -272,68 +272,68 @@ items:
       - "&cLOCKED"
 
   mission-timer:
-    name: "<gradient:#4ECDC4:#45B7D1>⏰ Time Until Reset</gradient>"
+    name: "&b⏰ Time Until Reset"
     lore:
       - "&7"
       - "&7Missions reset in:"
-      - "<gradient:#FFD93D:#FF6B6B>%reset_time%</gradient>"
+      - "&b%reset_time%"
       - "&7"
       - "&7Complete missions before"
       - "&7they reset to earn XP!"
 
   mission-completed:
-    name: "<gradient:#00FF88:#45B7D1>✓ %mission%</gradient>"
+    name: "&b✓ %mission%"
     lore:
       - "&7"
-      - "&8▸ &7Progress: <gradient:#00FF88:#45B7D1>%progress%/%required%</gradient>"
-      - "&8▸ &7Reward: <gradient:#FFD93D:#FF6B6B>%reward_xp% XP</gradient>"
+      - "&8▸ &7Progress: &b%progress%/%required%"
+      - "&8▸ &7Reward: &b%reward_xp% XP"
       - "&7"
-      - "&8▸ &7Resets in: <gradient:#FFD93D:#FF6B6B>%reset_time%</gradient>"
+      - "&8▸ &7Resets in: &b%reset_time%"
       - "&7"
-      - "<gradient:#00FF88:#45B7D1>✓ COMPLETED</gradient>"
+      - "&b✓ COMPLETED"
 
   mission-in-progress:
     name: "&c&l %mission%"
     lore:
       - "&7"
-      - "&8▸ &7Progress: <gradient:#FFE66D:#FF6B6B>%progress%/%required%</gradient>"
-      - "&8▸ &7Reward: <gradient:#FFD93D:#FF6B6B>%reward_xp% XP</gradient>"
+      - "&8▸ &7Progress: &b%progress%/%required%"
+      - "&8▸ &7Reward: &b%reward_xp% XP"
       - "&7"
-      - "&8▸ &7Resets in: <gradient:#FFD93D:#FF6B6B>%reset_time%</gradient>"
+      - "&8▸ &7Resets in: &b%reset_time%"
       - "&7"
-      - "<gradient:#FFE66D:#FF6B6B>⚡ IN PROGRESS</gradient>"
+      - "&b⚡ IN PROGRESS"
 
   leaderboard-title:
-    name: "<gradient:#FFD93D:#FF6B6B>Top 10 Players</gradient>"
+    name: "&bTop 10 Players"
     lore:
       - "&7"
-      - "&8▸ &7Season ends: <gradient:#FFD93D:#FF6B6B>%season_time%</gradient>"
+      - "&8▸ &7Season ends: &b%season_time%"
       - "&7"
       - "&7Compete for the top spots"
       - "&7and progress through the season!"
 
   leaderboard-player:
-    name: "%rank% <gradient:#4ECDC4:#45B7D1>%player%</gradient>"
+    name: "%rank% &b%player%"
     lore:
       - "&7"
-      - "&8▸ &7Level: <gradient:#4ECDC4:#45B7D1>%level%</gradient>"
-      - "&8▸ &7Total Levels: <gradient:#FFD93D:#FF6B6B>%total_levels%</gradient>"
-      - "&8▸ &7XP: <gradient:#4ECDC4:#45B7D1>%xp%</gradient>"
+      - "&8▸ &7Level: &b%level%"
+      - "&8▸ &7Total Levels: &b%total_levels%"
+      - "&8▸ &7XP: &b%xp%"
       - "&7"
       - "%status%"
 
   leaderboard-rank:
-    first: "<gradient:#FFD700:#FFA500>#1</gradient>"
-    second: "<gradient:#C0C0C0:#808080>#2</gradient>"
-    third: "<gradient:#CD7F32:#8B4513>#3</gradient>"
+    first: "&b#1"
+    second: "&b#2"
+    third: "&b#3"
     other: "&7#%rank%"
 
   leaderboard-status:
-    you: "<gradient:#00FF88:#45B7D1>★ THIS IS YOU! ★</gradient>"
+    you: "&b★ THIS IS YOU! ★"
     other: "&7Keep grinding to beat them!"
 
   back-button:
-    name: "<gradient:#FF6B6B:#FF0000>← Back</gradient>"
+    name: "&b← Back"
     lore:
       - "&7Return to Battle Pass"
 
@@ -346,22 +346,22 @@ time:
   hours: "hours"
   minute: "minute"
   minutes: "minutes"
-  available-now: "<gradient:#00FF88:#45B7D1>Available now!</gradient>"
+  available-now: "&bAvailable now!"
 
 reward-types:
-  free: "<gradient:#4ECDC4:#45B7D1>Free</gradient>"
-  premium: "<gradient:#FFD93D:#FF6B6B>Premium</gradient>"
+  free: "&bFree"
+  premium: "&bPremium"
 
 reward-level-locked:
-  name: "<gradient:#FF6B6B:#FF0000>Level %level% Reward</gradient>"
+  name: "&bLevel %level% Reward"
   lore-header:
     - "&7"
     - "&8▼ Rewards ▼"
   lore-footer:
     - "&7"
-    - "&8▸ &7Required Level: <gradient:#FF6B6B:#FF0000>%level%</gradient>"
+    - "&8▸ &7Required Level: &b%level%"
     - "&7"
-    - "<gradient:#FF6B6B:#FF0000>LOCKED</gradient>"
+    - "&bLOCKED"
 
 reward-claimed:
   name: "&8Level %level% %type% Reward"

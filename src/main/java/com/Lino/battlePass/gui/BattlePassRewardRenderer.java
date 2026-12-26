@@ -92,7 +92,7 @@ final class BattlePassRewardRenderer {
             return item;
 
         } else if (!hasAccess && isPremium) {
-            ItemStack item = createIcon(plugin.getConfigManager().getGuiPremiumNoPassMaterial(), Material.IRON_BARS, "gui.premium-no-pass");
+            ItemStack item = createIcon(plugin.getConfigManager().getGuiPremiumNoPassMaterial(), Material.FURNACE_MINECART, "gui.premium-no-pass");
             ItemMeta meta = item.getItemMeta();
             applyGuiCustomModelData(meta, "gui.premium-no-pass");
             meta.setDisplayName(plugin.getMessageManager().getMessage("items.reward-premium-locked.name",

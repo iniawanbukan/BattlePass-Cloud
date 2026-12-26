@@ -14,12 +14,18 @@ public class BattlePassGui extends BaseGui {
     private final int maxLevel;
 
     public BattlePassGui(BattlePass plugin, Player player, int page) {
-        super(plugin, plugin.getMessageManager().getMessage("gui.battlepass", "%page%",
-                String.valueOf(Pagination.clampPage(page, plugin.getRewardManager().getMaxLevel(), 9))), 54);
+        int totalPages = Pagination.pageCount(plugin.getRewardManager().getMaxLevel(), 9);
+        int currentPage = Pagination.clampPage(page, plugin.getRewardManager().getMaxLevel(), 9);
+        super(plugin, createTitle(plugin, currentPage, totalPages), 54);
         this.player = player;
         this.playerData = plugin.getPlayerDataManager().getPlayerData(player.getUniqueId());
         this.maxLevel = plugin.getRewardManager().getMaxLevel();
-        this.page = Pagination.clampPage(page, maxLevel, 9);
+        this.page = currentPage;
+    }
+
+    private static String createTitle(BattlePass plugin, int page, int totalPages) {
+        return plugin.getMessageManager().getMessage("gui.battlepass", "%page%",
+                String.valueOf(page), "%end_page%", String.valueOf(totalPages));
     }
 
     @Override

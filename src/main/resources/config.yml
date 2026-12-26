@@ -65,7 +65,7 @@ gui:
   reward-locked:
     free: GRAY_STAINED_GLASS
     premium: GRAY_STAINED_GLASS
-  premium-no-pass: IRON_BARS
+  premium-no-pass: FURNACE_MINECART
   reward-available: CHEST_MINECART
   reward-available-premium: FURNACE_MINECART
   reward-claimed:
