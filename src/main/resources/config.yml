@@ -68,8 +68,9 @@ gui:
   premium-no-pass: IRON_BARS
   reward-available: CHEST
   reward-claimed:
-    free: GREEN_STAINED_GLASS
-    premium: LIME_STAINED_GLASS
+    # A minecart clearly marks rewards that have already been taken.
+    free: MINECART
+    premium: MINECART
   separator: GRAY_STAINED_GLASS_PANE
   # Optional custom model data for the page navigation arrows
   navigation:

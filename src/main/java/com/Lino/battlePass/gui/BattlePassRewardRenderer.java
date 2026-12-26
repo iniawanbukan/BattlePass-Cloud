@@ -135,7 +135,7 @@ final class BattlePassRewardRenderer {
             return null;
         }
 
-        ItemStack item = createIcon(material, isPremium ? Material.LIME_STAINED_GLASS : Material.GREEN_STAINED_GLASS,
+        ItemStack item = createIcon(material, Material.MINECART,
                 isPremium ? "gui.reward-claimed.premium" : "gui.reward-claimed.free");
         ItemMeta meta = item.getItemMeta();
         applyGuiCustomModelData(meta, isPremium ? "gui.reward-claimed.premium" : "gui.reward-claimed.free");

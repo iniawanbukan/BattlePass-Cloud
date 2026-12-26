@@ -239,7 +239,7 @@ items:
       - "<gradient:#00FF88:#45B7D1>▶ CLICK TO CLAIM!</gradient>"
 
   reward-claimed:
-    name: "&8Level %level% Reward"
+    name: "&8Level %level% %type% Reward - Claimed"
     lore-header:
       - "&7"
       - "&8▼ Rewards ▼"
@@ -247,7 +247,7 @@ items:
       - "&7"
       - "&8▸ &7Required Level: &8%level%"
       - "&7"
-      - "&8✓ ALREADY CLAIMED"
+      - "&8Minecart marker: already claimed"
 
   reward-premium-locked:
     name: "<gradient:#FFD93D:#FF6B6B>Level %level% Premium Reward</gradient>"
