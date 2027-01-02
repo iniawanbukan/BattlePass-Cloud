@@ -75,12 +75,6 @@ public class BattlePassCommand implements CommandExecutor {
             case "resetplayer":
                 return players.handleResetPlayer(sender, args);
 
-            case "addpremium":
-                return players.handlePremiumCommand(sender, args, true);
-
-            case "removepremium":
-                return players.handlePremiumCommand(sender, args, false);
-
             case "addxp":
                 return players.handleXPCommand(sender, args, true);
 
@@ -120,8 +114,6 @@ public class BattlePassCommand implements CommandExecutor {
             sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.reset-season"));
             sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.reset-missions"));
             sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.reset-player"));
-            sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.add-premium"));
-            sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.remove-premium"));
             sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.add-xp"));
             sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.remove-xp"));
             sender.sendMessage(plugin.getMessageManager().getMessage("messages.help.giveitem"));

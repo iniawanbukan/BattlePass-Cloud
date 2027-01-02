@@ -49,6 +49,14 @@ public class RewardManager {
     }
 
     public int countAvailableRewards(PlayerData data) {
+        return countAvailableRewards(data, false);
+    }
+
+    public int countAvailableRewards(Player player, PlayerData data) {
+        return countAvailableRewards(data, player.hasPermission("battlepass.premium"));
+    }
+
+    private int countAvailableRewards(PlayerData data, boolean hasPremium) {
         int count = 0;
         for (int level : freeRewardsByLevel.keySet()) {
             if (data.level >= level && !data.claimedFreeRewards.contains(level)) {
@@ -56,7 +64,7 @@ public class RewardManager {
             }
         }
 
-        if (data.hasPremium) {
+        if (hasPremium) {
             for (int level : premiumRewardsByLevel.keySet()) {
                 if (data.level >= level && !data.claimedPremiumRewards.contains(level)) {
                     count++;

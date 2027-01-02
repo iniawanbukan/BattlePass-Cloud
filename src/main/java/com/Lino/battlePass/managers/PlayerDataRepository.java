@@ -50,7 +50,6 @@ final class PlayerDataRepository {
                             data.level = rs.getInt("level");
                             data.lastNotification = rs.getInt("last_notification");
                             data.totalLevels = rs.getInt("total_levels");
-                            data.hasPremium = rs.getInt("has_premium") == 1;
                             data.lastDailyReward = rs.getLong("last_daily_reward");
                             data.excludeFromTop = rs.getInt("exclude_from_top") == 1;
 
@@ -152,7 +151,7 @@ final class PlayerDataRepository {
                         ps.setString(4, data.claimedPremiumRewards.stream().map(String::valueOf).collect(Collectors.joining(",")));
                         ps.setInt(5, data.lastNotification);
                         ps.setInt(6, data.totalLevels);
-                        ps.setInt(7, data.hasPremium ? 1 : 0);
+                        ps.setInt(7, 0);
                         ps.setLong(8, data.lastDailyReward);
                         ps.setInt(9, data.excludeFromTop ? 1 : 0);
                         ps.setString(10, uuid.toString());

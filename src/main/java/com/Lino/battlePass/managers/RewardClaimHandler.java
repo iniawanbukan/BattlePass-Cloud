@@ -35,7 +35,7 @@ final class RewardClaimHandler {
             player.sendMessage(messages.getPrefix() + messages.getMessage("messages.data-loading"));
             return;
         }
-        if (level < 1 || data.level < level || (isPremium && !data.hasPremium) || rewards == null || rewards.isEmpty()) {
+        if (level < 1 || data.level < level || (isPremium && !player.hasPermission("battlepass.premium")) || rewards == null || rewards.isEmpty()) {
             player.sendMessage(messages.getPrefix() + messages.getMessage("messages.rewards.cannot-claim"));
             return;
         }

@@ -176,7 +176,7 @@ public class GuiClickListener implements Listener {
             int level = Pagination.levelAt(currentPage, 9, index);
             if (level == 0) return;
 
-            if (!data.hasPremium) {
+            if (!player.hasPermission("battlepass.premium")) {
                 player.sendMessage(plugin.getMessageManager().getPrefix() +
                         plugin.getMessageManager().getMessage("messages.premium.required"));
                 player.playSound(player.getLocation(), Sound.ENTITY_VILLAGER_NO, 1.0f, 1.0f);
@@ -249,7 +249,7 @@ public class GuiClickListener implements Listener {
                                         "%level%", String.valueOf(data.level)));
                         player.playSound(player.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1.0f, 1.0f);
 
-                        int available = plugin.getRewardManager().countAvailableRewards(data);
+                        int available = plugin.getRewardManager().countAvailableRewards(player, data);
                         if (available > 0) {
                             player.sendMessage(plugin.getMessageManager().getPrefix() +
                                     plugin.getMessageManager().getMessage("messages.new-rewards"));

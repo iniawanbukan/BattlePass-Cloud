@@ -115,4 +115,5 @@ Crafting and villager trading use the facade's MONITOR/ignoreCancelled statistic
 - Read-only menu actions use top-inventory raw slots; bottom inventory clicks must never trigger a button. Top-inventory drags are blocked while bottom-only and foreign drags remain independent.
 - Reward rows take precedence over material-based buttons; configurable reward icons may use action-button materials. Controls/back buttons require their fixed slots.
 - Version comes from `pom.xml` and is filtered into `plugin.yml`. Do not hardcode a second descriptor version.
+- Premium access comes from the Bukkit/LuckPerms `battlepass.premium` permission. The legacy `has_premium` database column remains for schema compatibility but is not used for authorization or written as an access decision.
 - `MessageManager` loads packaged message defaults in memory for missing keys; custom translations win and the server's file is not rewritten.

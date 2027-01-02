@@ -37,7 +37,7 @@ final class BattlePassMenuControls {
         meta.setDisplayName(plugin.getMessageManager().getMessage("items.progress.name"));
 
         List<String> lore = new ArrayList<>();
-        String premiumStatus = playerData.hasPremium ?
+        String premiumStatus = player.hasPermission("battlepass.premium") ?
                 plugin.getMessageManager().getMessage("items.premium-status.active") :
                 plugin.getMessageManager().getMessage("items.premium-status.inactive");
 

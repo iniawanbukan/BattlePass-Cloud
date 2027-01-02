@@ -124,8 +124,7 @@ For contributors and AI agents, start with the [development quick reference](doc
 | `/bp` or `/battlepass` | `battlepass.use` | Opens the main Battle Pass menu. |
 | `/bp help` | `battlepass.use` | Shows the help menu. |
 | `/bp giveitem <type> <player> <amount>` | `battlepass.admin` | Give special items (`premium`, `levelboost`, `xpevent`). |
-| `/bp addpremium <player>` | `battlepass.admin` | Force unlock Premium Pass for a player. |
-| `/bp removepremium <player>` | `battlepass.admin` | Remove the Premium Pass from a player. |
+| Premium Pass access | `battlepass.premium` | Grant or revoke this permission with LuckPerms. |
 | `/bp addxp <player> <amount>` | `battlepass.admin` | Give XP to a player. |
 | `/bp removexp <player> <amount>` | `battlepass.admin` | Remove XP from a player. |
 | `/bp addlevel <player> <amount>` | `battlepass.admin` | Give levels to a player (clamped to max level). |

@@ -1,9 +1,9 @@
 package com.Lino.battlePass.commands;
 
 import org.bukkit.Bukkit;
-import org.bukkit.Sound;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
+import org.bukkit.Sound;
 
 import com.Lino.battlePass.BattlePass;
 import com.Lino.battlePass.models.PlayerData;
@@ -62,53 +62,6 @@ final class PlayerAdminCommands {
         return true;
     }
 
-    boolean handlePremiumCommand(CommandSender sender, String[] args, boolean add) {
-        if (!sender.hasPermission("battlepass.admin")) {
-            sender.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.no-permission"));
-            return true;
-        }
-
-        if (args.length < 2) {
-            String usage = add ? "messages.usage.add-premium" : "messages.usage.remove-premium";
-            sender.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage(usage));
-            return true;
-        }
-
-        Player target = Bukkit.getPlayer(args[1]);
-        if (target == null) {
-            sender.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.player-not-found"));
-            return true;
-        }
-
-        PlayerData data = plugin.getPlayerDataManager().getPlayerData(target.getUniqueId());
-        if (data == null) {
-            sender.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.data-loading"));
-            return true;
-        }
-        data.hasPremium = add;
-        plugin.getPlayerDataManager().markForSave(target.getUniqueId());
-
-        if (add) {
-            sender.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.premium.given-sender",
-                            "%target%", target.getName()));
-            target.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.premium.given-target"));
-            target.playSound(target.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1.0f, 1.0f);
-        } else {
-            sender.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.premium.removed-sender",
-                            "%target%", target.getName()));
-            target.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.premium.removed-target"));
-        }
-
-        return true;
-    }
     boolean handleAddLevel(CommandSender sender, String[] args, boolean add) {
     if (!sender.hasPermission("battlepass.admin")) {
         sender.sendMessage(plugin.getMessageManager().getPrefix() +
@@ -168,7 +121,7 @@ final class PlayerAdminCommands {
                                 "%level%", String.valueOf(newLevel)));
                 target.playSound(target.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1.0f, 1.0f);
 
-                int available = plugin.getRewardManager().countAvailableRewards(data);
+                int available = plugin.getRewardManager().countAvailableRewards(target, data);
                 if (available > 0) {
                     target.sendMessage(plugin.getMessageManager().getPrefix() +
                             plugin.getMessageManager().getMessage("messages.new-rewards"));
@@ -350,7 +303,7 @@ final class PlayerAdminCommands {
                             "%level%", String.valueOf(data.level)));
             player.playSound(player.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1.0f, 1.0f);
 
-            int available = plugin.getRewardManager().countAvailableRewards(data);
+            int available = plugin.getRewardManager().countAvailableRewards(player, data);
             if (available > 0) {
                 player.sendMessage(plugin.getMessageManager().getPrefix() +
                         plugin.getMessageManager().getMessage("messages.new-rewards"));

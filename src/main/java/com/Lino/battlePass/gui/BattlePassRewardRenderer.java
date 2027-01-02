@@ -6,6 +6,7 @@ import com.Lino.battlePass.models.Reward;
 import com.Lino.battlePass.utils.GradientColorParser;
 import com.Lino.battlePass.utils.Pagination;
 import org.bukkit.Material;
+import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
@@ -19,13 +20,15 @@ import java.util.Set;
 final class BattlePassRewardRenderer {
 
     private final BattlePass plugin;
+    private final Player player;
     private final PlayerData playerData;
     private final int page;
     private final int maxLevel;
     private final Set<String> warnedIcons = new HashSet<>();
 
-    BattlePassRewardRenderer(BattlePass plugin, PlayerData playerData, int page, int maxLevel) {
+    BattlePassRewardRenderer(BattlePass plugin, Player player, PlayerData playerData, int page, int maxLevel) {
         this.plugin = plugin;
+        this.player = player;
         this.playerData = playerData;
         this.page = page;
         this.maxLevel = maxLevel;
@@ -42,7 +45,8 @@ final class BattlePassRewardRenderer {
             List<Reward> premiumLevel = premiumRewards.get(level);
             if (premiumLevel != null && !premiumLevel.isEmpty()) {
                 if (!playerData.claimedPremiumRewards.contains(level)) {
-                    ItemStack premiumItem = createRewardItem(premiumLevel, level, playerData, playerData.hasPremium, true);
+                    ItemStack premiumItem = createRewardItem(premiumLevel, level, playerData,
+                            player.hasPermission("battlepass.premium"), true);
                     gui.setItem(9 + i, premiumItem);
                 } else {
                     if (!plugin.getConfigManager().shouldHidePremiumClaimedRewards()) {

@@ -49,37 +49,16 @@ final class CustomItemRedemptions {
     void handlePremiumPassUse(PlayerInteractEvent event, Player player, ItemStack item) {
         event.setCancelled(true);
 
-        PlayerData data = plugin.getPlayerDataManager().getPlayerData(player.getUniqueId());
-        if (data == null) {
-            player.sendMessage(plugin.getMessageManager().getPrefix() +
-                    plugin.getMessageManager().getMessage("messages.data-loading"));
-            return;
-        }
-
-        if (data.hasPremium) {
+        if (player.hasPermission("battlepass.premium")) {
             player.sendMessage(plugin.getMessageManager().getPrefix() +
                     plugin.getMessageManager().getMessage("messages.items.already-have-premium"));
             player.playSound(player.getLocation(), Sound.ENTITY_VILLAGER_NO, 1.0f, 1.0f);
             return;
         }
 
-        data.hasPremium = true;
-        plugin.getPlayerDataManager().markForSave(player.getUniqueId());
-
-        consumeHeldItem(event, player, item);
-
         player.sendMessage(plugin.getMessageManager().getPrefix() +
-                plugin.getMessageManager().getMessage("messages.items.premium-activated"));
-        player.playSound(player.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1.0f, 1.0f);
-        player.playSound(player.getLocation(), Sound.ENTITY_ENDER_DRAGON_GROWL, 0.5f, 1.2f);
-
-        for (int i = 0; i < 20; i++) {
-            final int index = i;
-            effects.playLater(player, i * 2L, () -> {
-                player.playSound(player.getLocation(), Sound.BLOCK_NOTE_BLOCK_CHIME,
-                        0.5f, 0.5f + (index * 0.1f));
-            });
-        }
+                plugin.getMessageManager().getMessage("messages.items.premium-managed-by-permission"));
+        player.playSound(player.getLocation(), Sound.ENTITY_VILLAGER_NO, 1.0f, 1.0f);
     }
 
     void handleLevelBoostUse(PlayerInteractEvent event, Player player, BooleanSupplier currentUse) {
@@ -154,7 +133,7 @@ final class CustomItemRedemptions {
         }
 
         if (levelsGained > 0) {
-            int available = plugin.getRewardManager().countAvailableRewards(data);
+            int available = plugin.getRewardManager().countAvailableRewards(player, data);
             if (available > 0) {
                 player.sendMessage(plugin.getMessageManager().getPrefix() +
                         plugin.getMessageManager().getMessage("messages.new-rewards"));

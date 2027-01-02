@@ -128,7 +128,7 @@ public class PlayerConnectionListener implements Listener {
                 PlayerData data = plugin.getPlayerDataManager().getPlayerData(uuid);
                 if (!isCurrent()) return;
                 if (data != null) {
-                    int available = plugin.getRewardManager().countAvailableRewards(data);
+                    int available = plugin.getRewardManager().countAvailableRewards(player, data);
                     if (!isCurrent()) return;
                     if (available > 0) {
                         String message = plugin.getMessageManager().getPrefix() +

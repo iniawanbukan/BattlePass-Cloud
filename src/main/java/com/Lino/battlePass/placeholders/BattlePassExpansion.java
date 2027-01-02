@@ -6,6 +6,8 @@ import com.Lino.battlePass.models.PlayerData;
 import com.Lino.battlePass.utils.DailyRewardCooldown;
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 import org.bukkit.OfflinePlayer;
+import org.bukkit.Bukkit;
+import org.bukkit.entity.Player;
 
 import java.util.List;
 import java.util.Locale;
@@ -95,15 +97,25 @@ public class BattlePassExpansion extends PlaceholderExpansion {
             case "xp_progress" -> data.xp + "/" + plugin.getConfigManager().getXpPerLevel();
             case "xp_percentage" -> String.valueOf((long) data.xp * 100 / Math.max(1, plugin.getConfigManager().getXpPerLevel()));
             case "total_levels" -> String.valueOf(data.totalLevels);
-            case "premium" -> data.hasPremium ? "Yes" : "No";
-            case "premium_status" -> data.hasPremium ? "Active" : "Inactive";
-            case "available_rewards" -> player.isOnline() ? String.valueOf(plugin.getRewardManager().countAvailableRewards(data)) : "0";
+            case "premium" -> hasPremiumPermission(player) ? "Yes" : "No";
+            case "premium_status" -> hasPremiumPermission(player) ? "Active" : "Inactive";
+            case "available_rewards" -> onlinePlayer(player) != null
+                    ? String.valueOf(plugin.getRewardManager().countAvailableRewards(onlinePlayer(player), data)) : "0";
             case "daily_reward_time" -> plugin.getMissionManager().getTimeUntilDailyReward(data.lastDailyReward);
             case "daily_reward_available" -> DailyRewardCooldown.isAvailable(data.lastDailyReward, System.currentTimeMillis()) ? "Yes" : "No";
             case "completed_missions" -> String.valueOf(plugin.getMissionManager().getCompletedMissionsCount(data));
             case "missions_progress" -> plugin.getMissionManager().getCompletedMissionsCount(data) + "/" + plugin.getMissionManager().getDailyMissions().size();
             default -> mission(data, identifier.substring(8));
         };
+    }
+
+    private boolean hasPremiumPermission(OfflinePlayer player) {
+        Player online = onlinePlayer(player);
+        return online != null && online.hasPermission("battlepass.premium");
+    }
+
+    private Player onlinePlayer(OfflinePlayer player) {
+        return player == null ? null : Bukkit.getPlayer(player.getUniqueId());
     }
 
     private String mission(PlayerData data, String identifier) {

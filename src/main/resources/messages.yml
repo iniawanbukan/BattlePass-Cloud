@@ -19,8 +19,6 @@ messages:
 
   usage:
     battlepass: "&bUsage: &f/battlepass"
-    add-premium: "&bUsage: &f/battlepass addpremium <player>"
-    remove-premium: "&bUsage: &f/battlepass removepremium <player>"
     add-xp: "&bUsage: &f/battlepass addxp <player> <amount>"
     remove-xp: "&bUsage: &f/battlepass removexp <player> <amount>"
     add-level: "&eUsage: /battlepass addlevel <player> <amount>"
@@ -44,8 +42,6 @@ messages:
     reset-season: "&b/bp reset season &7- Force reset the season"
     reset-missions: "&b/bp reset missions &7- Force reset daily missions"
     reset-player: "&b/bp resetplayer <player> &7- Reset battle pass progress for a player"
-    add-premium: "&b/bp addpremium <player> &7- Give premium pass"
-    remove-premium: "&b/bp removepremium <player> &7- Remove premium pass"
     add-xp: "&b/bp addxp <player> <amount> &7- Add XP to a player"
     add-level: "&b/bp addlevel <player> <amount> &7- Add levels to a player"
     remove-level: "&b/bp removelevel <player> <amount> &7- Remove levels from a player"
@@ -145,6 +141,7 @@ messages:
     received: "&b✓ You received &b%amount%x %item%"
     already-have-premium: "&b✗ You already have the Premium Battle Pass!"
     premium-activated: "&b★ PREMIUM ACTIVATED ★\n&bYou now have access to all premium rewards!"
+    premium-managed-by-permission: "&b✗ Premium access is managed by the battlepass.premium permission."
     max-level-reached: "&b✗ You have already reached the maximum level!"
     xp-boost-used: "&b★ XP BOOST!\n&bConsumed %items% elixir(s) and gained %amount% XP!"
     xp-event-activated: "&bXP EVENT! &b%player% &fhas activated a &b2x XP Event for &b%duration%!"

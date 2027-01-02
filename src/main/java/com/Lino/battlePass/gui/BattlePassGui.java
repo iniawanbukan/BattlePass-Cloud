@@ -38,7 +38,7 @@ public class BattlePassGui extends BaseGui {
         Inventory gui = createInventory();
 
         BattlePassMenuControls controls = new BattlePassMenuControls(plugin, player, playerData, page, maxLevel);
-        BattlePassRewardRenderer rewards = new BattlePassRewardRenderer(plugin, playerData, page, maxLevel);
+        BattlePassRewardRenderer rewards = new BattlePassRewardRenderer(plugin, player, playerData, page, maxLevel);
 
         controls.setupProgressItem(gui);
         rewards.setupRewards(gui);

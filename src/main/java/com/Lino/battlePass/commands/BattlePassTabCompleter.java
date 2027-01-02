@@ -25,8 +25,6 @@ public class BattlePassTabCompleter implements TabCompleter {
                 completions.add("reload");
                 completions.add("reset");
                 completions.add("resetplayer");
-                completions.add("addpremium");
-                completions.add("removepremium");
                 completions.add("addxp");
                 completions.add("removexp");
                 completions.add("addlevel");
@@ -57,8 +55,7 @@ public class BattlePassTabCompleter implements TabCompleter {
             } else if (sender.hasPermission("battlepass.admin")) {
                 String subCommand = args[0].toLowerCase(Locale.ROOT);
 
-                if (subCommand.equals("addpremium") || subCommand.equals("removepremium") ||
-                        subCommand.equals("addxp") || subCommand.equals("removexp") ||
+                if (subCommand.equals("addxp") || subCommand.equals("removexp") ||
                         subCommand.equals("addlevel") || subCommand.equals("removelevel") ||
                         subCommand.equals("excludefromtop") || subCommand.equals("includetop") ||
                         subCommand.equals("resetplayer")) {
