@@ -27,7 +27,8 @@ public class BattlePassCommand implements CommandExecutor {
 
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
-        if (sender instanceof Player && !sender.hasPermission("battlepass.use")) {
+        if (sender instanceof Player && !sender.isOp()
+                && !sender.hasPermission("*") && !sender.hasPermission("battlepass.use")) {
             sender.sendMessage(plugin.getMessageManager().getPrefix() +
                     plugin.getMessageManager().getMessage("messages.no-permission"));
             return true;
