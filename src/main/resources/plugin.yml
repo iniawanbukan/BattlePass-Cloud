@@ -24,7 +24,7 @@ commands:
 permissions:
   battlepass.use:
     description: Allows use of /battlepass command
-    default: true
+    default: false
   battlepass.admin:
     description: Access to Battle Pass administration commands
     default: op

@@ -121,7 +121,7 @@ For contributors and AI agents, start with the [development quick reference](doc
 
 | Command | Permission | Description |
 | :--- | :--- | :--- |
-| `/bp` or `/battlepass` | `battlepass.use` | Opens the main Battle Pass menu. |
+| `/bp` or `/battlepass` | `battlepass.use` | Opens the main Battle Pass menu. All player access, including subcommands, requires this permission. |
 | `/bp help` | `battlepass.use` | Shows the help menu. |
 | `/bp giveitem <type> <player> <amount>` | `battlepass.admin` | Give special items (`premium`, `levelboost`, `xpevent`). |
 | Premium Pass access | `battlepass.premium` | Grant or revoke this permission with LuckPerms. |
