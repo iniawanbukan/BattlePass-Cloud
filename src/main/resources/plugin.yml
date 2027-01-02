@@ -18,8 +18,6 @@ commands:
     description: Open the BattlePass GUI or manage battle pass system
     usage: /battlepass [help|reload|addxp|removexp] [player] [amount]
     aliases: [bp, pass]
-    permission: battlepass.use
-    permission-message: You don't have permission to use this command!
 
 permissions:
   battlepass.use:
